@@ -1,0 +1,7 @@
+{
+  "name": "Local Jarvis AI",
+  "description": "A privacy-focused, locally-run AI assistant that automates email, calendar, notes, and web tasks—controlled by voice (“Hey Jarvis!”), chat UI, or mobile. Powered by Llama 3 (via Ollama), with secure remote access through Cloudflare Tunnel. Runs on Windows, macOS, and Linux. No data leaves your machine.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
